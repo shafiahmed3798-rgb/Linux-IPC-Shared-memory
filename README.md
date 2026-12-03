@@ -100,7 +100,9 @@ int main(int argc, char *argv[]) {
 ```
 ## OUTPUT
 
-![Uploading image.png…]()
+
+<img width="418" height="322" alt="image" src="https://github.com/user-attachments/assets/1230f3e8-b08a-4e5b-a78a-74f17fcac56b" />
+
 
 # RESULT:
 The program is executed successfully.
